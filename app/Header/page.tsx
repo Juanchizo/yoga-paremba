@@ -62,7 +62,7 @@ function Header() {
       <div className="max-w-7xl w-full mx-auto px-5 flex items-center justify-between">
         
         {/* Brand / Logo */}
-        <Link href="https://www.instagram.com/tatimonteroyoga?igsh=enIyNnI5Z2Y1NjJp" target="_blank" className="flex items-center gap-2 group">
+        <Link href="/" target="_self" className="flex items-center gap-2 group">
           <div className="relative h-30 rounded-full overflow-hidden flex items-center justify-center">
             <Image 
               src={Tatifoto.src} 
